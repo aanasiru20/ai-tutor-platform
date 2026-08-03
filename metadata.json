@@ -1,0 +1,6 @@
+{
+  "name": "Jadebyte AI Tutor Platform",
+  "description": "An AI-powered learning platform landing page with interactive AI Tutor chat widget, how it works, features, pricing, testimonials, dark mode and motion animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
